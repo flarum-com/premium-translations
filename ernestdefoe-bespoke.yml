@@ -18,6 +18,13 @@ ernestdefoe-bespoke:
     # ---- discussion list cards ----
     replies_count: "{count, plural, one {# reply} other {# replies}}"
     views_count: "{count, plural, one {# view} other {# views}}"
+    ago_seconds: "{count}s ago"
+    ago_minutes: "{count}m ago"
+    ago_hours: "{count}h ago"
+    ago_days: "{count}d ago"
+    ago_weeks: "{count}w ago"
+    ago_months: "{count}mo ago"
+    ago_years: "{count}y ago"
     card_menu: Discussion actions
     typing_count: "{count, plural, one {# typing…} other {# typing…}}"
     tag_typing: Someone is typing in this tag…
@@ -56,6 +63,9 @@ ernestdefoe-bespoke:
     inspect_link: Link
     header_nav_label: Navigation
     categories_no_discussions: No discussions yet
+    categories_discussions_label: "{count, plural, one {discussion} other {discussions}}"
+    categories_posts_label: "{count, plural, one {post} other {posts}}"
+    categories_more_subforums: "+{count} more"
 
     # ---- tabs ----
     tab_palette: Palette
