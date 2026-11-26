@@ -13,6 +13,7 @@ ernestdefoe-bespoke:
 
     # ---- reading aids ----
     to_top: Back to top
+    to_bottom: Go to the bottom
     toc: Contents
 
     # ---- discussion list cards ----
@@ -322,9 +323,15 @@ ernestdefoe-bespoke:
     site_footer_addlink: Add link
     site_footer_link_label: Label
     site_footer_social: Social links
+    site_scroll: Scroll buttons
+    site_scroll_top: Top
+    site_scroll_bottom: Bottom
+    site_scroll_both: Both
+    site_scroll_off: "Off"
 
     # ---- presets ----
     presets_title: Starter themes
+    presets_preview_hint: Point at a starter to preview it on the page; click to use it.
     presets_library: Theme library
     presets_export: Export theme JSON
     presets_import: Import theme JSON
@@ -336,6 +343,7 @@ ernestdefoe-bespoke:
     too_long: "{field} is {length} characters; the limit is {limit}. Nothing was saved."
     too_many_widgets: "The {zone} zone has {count} widgets; the limit is {limit}. Nothing was saved."
     too_many_links: "The footer has {count} links; the limit is {limit}. Nothing was saved."
+    html_not_allowed: "A Text block has HTML that isn't allowed: {items}. Scripts and event handlers never are; images, tables, collapsible sections and SVG can be turned on in Bespoke's settings. Nothing was saved."
     document_too_large: "This theme is too large to save: {size} KB, and a theme can hold {limit} KB. Shorten the custom CSS or remove some widgets. Nothing was saved."
     field:
       css: Custom CSS
@@ -355,8 +363,21 @@ ernestdefoe-bespoke:
       footer_links_url: A footer link address
       footer_social: A social link
       layout_zones_widget: A widget's text
+      layout_zones_text: A Text block
   admin:
-    default_preset: Default preset for new installs
-    enable_theme: Apply the Bespoke theme to the forum
+    default_preset: Default preset
+    default_preset_help: Used until you publish a theme of your own.
+    text_max: Maximum length of a Text block
+    text_max_help: "In characters, from 500 to 20,000. Every block still has to fit in the theme, which holds about 63 KB in all."
+    text_groups: Allowed in Text blocks
+    text_groups_help: "What a Text block may contain beside basic formatting (headings, bold, lists, links). Anything else is refused when the theme is saved, and never shown."
+    text_images: Images
+    text_tables: Tables
+    text_details: Collapsible sections (details and summary)
+    text_svg: Inline SVG drawings
+    text_svg_help: "Shapes, paths, gradients and text, for icons such as a weather widget. Scripts, links, embedded images and animations inside an SVG are never allowed."
+    switch_moved_title: The Bespoke theme is switched off on this forum
+    switch_moved: "The \"Apply the Bespoke theme\" switch has moved: to turn Bespoke off, disable the extension instead. Until then this forum keeps the setting it had."
+    switch_moved_turn_on: Turn Bespoke back on
     permission_edit: Use the Bespoke theme editor
-    permission_customize: Personalise their own view (My Theme)
+    permission_customize: Personalize their own view (My Theme)
