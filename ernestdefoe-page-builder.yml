@@ -112,6 +112,8 @@ ernestdefoe-page-builder:
       posts_one: "{count} post"
       posts_other: "{count} posts"
       discussions: "{count} discussions"
+      views: "{count, plural, one {# view} other {# views}}"
+      likes: "{count, plural, one {# like} other {# likes}}"
       stat_members: Members
       stat_discussions: Discussions
       stat_posts: Posts
@@ -650,6 +652,8 @@ ernestdefoe-page-builder:
 
     schema:
       multiselect_empty: Nothing available to choose from yet.
+      parts_up: "Move {part} up"
+      parts_down: "Move {part} down"
 
     designer:
       back_pages: Pages
@@ -1043,6 +1047,19 @@ ernestdefoe-page-builder:
           help: 'Only show discussions carrying one of these tags — e.g. pick your blog tag to list recent blog posts.'
         'limit':
           label: 'How many'
+        'parts':
+          label: 'What each row shows'
+          help: 'Tick the parts to show and move them into the order you want. The avatar always sits on the left and the reply count on the right.'
+          options:
+            avatar: 'Avatar'
+            title: 'Title'
+            excerpt: 'Excerpt of the first post'
+            tag: 'Tag'
+            author: 'Last poster'
+            time: 'Time of the last reply'
+            replies: 'Reply count'
+            views: 'Views'
+            likes: 'Likes on the first post'
       'featured-discussions':
         name: 'Featured Discussions'
         'title':
@@ -1113,10 +1130,18 @@ ernestdefoe-page-builder:
           help: 'Pick exactly which tags appear, in place of the automatic selection.'
         'primary_only':
           label: 'Primary tags only (automatic mode)'
-        'show_count':
-          label: 'Show discussion counts'
         'limit':
           label: 'Max tags'
+        'parts':
+          label: 'What each tile shows'
+          help: 'Tick the parts to show and move them into the order you want.'
+          options:
+            icon: 'Icon'
+            name: 'Name'
+            description: 'Description'
+            count: 'Discussion count'
+            last: 'Latest discussion'
+            accent: 'Tag colour along the top'
       'blog-posts':
         name: 'Blog Posts'
         'title':
