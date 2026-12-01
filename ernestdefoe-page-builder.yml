@@ -185,7 +185,7 @@ ernestdefoe-page-builder:
         blog_missing: >-
           This needs FriendsOfFlarum Blog, which is not installed. The section fills itself in
           once it is, and shows nothing to visitors in the meantime.
-        by_user: "by {user}"
+        by_user: "by {name}"
         replies: "{count, plural, one {# reply} other {# replies}}"
         someone: someone
         staff: Staff
@@ -402,7 +402,7 @@ ernestdefoe-page-builder:
       articles_or: — or promote a forum discussion —
       articles_loading: Loading your latest discussions…
       articles_none: No discussions found yet.
-      articles_meta: "by {user} · {count, plural, one {# reply} other {# replies}}"
+      articles_meta: "by {name} · {count, plural, one {# reply} other {# replies}}"
       promote: Promote
       promoting: Publishing…
       promoted: Published as an article.
