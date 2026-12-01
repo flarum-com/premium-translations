@@ -339,6 +339,11 @@ ernestdefoe-bespoke:
     presets_imported: Theme imported — review and publish to go live
     presets_import_error: That file isn’t a valid Bespoke theme
 
+    # ---- who is typing (flarum/realtime), ghost post ----
+    typing_ghost:
+      one: "{name} is writing a reply"
+      two: "{name} and {other} are writing replies"
+      many: "{name}, {other} and {count, plural, one {# other} other {# others}} are writing replies"
   api:
     too_long: "{field} is {length} characters; the limit is {limit}. Nothing was saved."
     too_many_widgets: "The {zone} zone has {count} widgets; the limit is {limit}. Nothing was saved."
@@ -366,6 +371,10 @@ ernestdefoe-bespoke:
       layout_zones_text: A Text block
   admin:
     default_preset: Default preset
+    typing_indicator: Who is typing
+    typing_indicator_help: "How Flarum Realtime shows the members writing a reply. Ghost post shows a placeholder post at the end of the discussion while someone types, and nothing otherwise. Classic keeps Realtime's own bar, which always shows."
+    typing_indicator_ghost: Ghost post
+    typing_indicator_classic: Classic
     default_preset_help: Used until you publish a theme of your own.
     text_max: Maximum length of a Text block
     text_max_help: "In characters, from 500 to 20,000. Every block still has to fit in the theme, which holds about 63 KB in all."
