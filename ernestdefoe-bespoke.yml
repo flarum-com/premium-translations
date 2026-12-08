@@ -200,6 +200,14 @@ ernestdefoe-bespoke:
     layout_hero_locked: Always show
     layout_page_hero_padding: Page hero padding
     layout_page_hero_padding_hint: Space above and below the title in the discussion, tag and profile heroes.
+    layout_hero_auto: Auto
+    layout_page_hero_color: Discussion and tag hero color
+    layout_page_hero_color_theme: Theme
+    layout_page_hero_color_tag: Tag color
+    layout_page_hero_color_native: Flarum
+    layout_page_hero_color_hint: "Theme: the hero gradient above. Tag color: the tag's own color as a gradient, the theme's where a tag has none. Flarum: Flarum's own hero, flat in the tag's color."
+    layout_discussion_hero_height: Discussion hero height
+    layout_discussion_hero_height_hint: The least height of the hero at the top of a discussion; a long title can still make it taller. Auto sizes it by its title.
 
     # ---- widgets ----
     widgets_tray: Click a widget to add it
