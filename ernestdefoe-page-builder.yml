@@ -722,6 +722,8 @@ ernestdefoe-page-builder:
       preview: Preview
       is_default: This page is your forum’s default landing route.
       not_default: Selected — set it as the default route in Basics to finish.
+      tab_title: Home page title
+      tab_title_help: "What search results and the browser tab show for your front page, followed by the forum's name, for example Flarum Extensions and Themes. Empty: the forum's name alone."
 
     pages:
       title: Pages
