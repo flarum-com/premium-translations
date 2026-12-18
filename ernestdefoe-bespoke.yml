@@ -383,6 +383,14 @@ ernestdefoe-bespoke:
     typing_indicator_help: "How Flarum Realtime shows the members writing a reply. Ghost post shows a placeholder post at the end of the discussion while someone types, and nothing otherwise. Classic keeps Realtime's own bar, which always shows."
     typing_indicator_ghost: Ghost post
     typing_indicator_classic: Classic
+    editor_entry: Theme editor entry
+    editor_entry_help: "Where the people who may edit the theme open the editor. The avatar menu keeps the page clear; the floating button sits in the bottom-left corner of every page. Hidden shows neither, and members who may personalize their own view then have no way in; admins use Open theme editor below."
+    editor_entry_menu: Avatar menu
+    editor_entry_button: Floating button
+    editor_entry_both: Both
+    editor_entry_hidden: Hidden
+    open_editor: Open theme editor
+    open_editor_help: "Opens the forum with the theme editor already open. It works whatever the Theme editor entry above is set to, Hidden included."
     default_preset_help: Used until you publish a theme of your own.
     text_max: Maximum length of a Text block
     text_max_help: "In characters, from 500 to 20,000. Every block still has to fit in the theme, which holds about 63 KB in all."
