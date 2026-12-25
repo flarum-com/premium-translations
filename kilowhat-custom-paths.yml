@@ -9,6 +9,8 @@ kilowhat-custom-paths:
                 flarum-tags: Flarum's Tags
                 flarum-subscriptions: Flarum's Subscriptions
                 flarum-flags: Flarum's Flags
+                flarum-deck: Flarum's Deck
+                flarum-messages: Flarum's Messages
                 kilowhat-formulaire: KILOWHAT Formulaire
                 fof-user-directory: FriendsOfFlarum's User Directory
                 fof-pages: FriendsOfFlarum's Pages
@@ -44,6 +46,10 @@ kilowhat-custom-paths:
                 tag: Tag discussions
                 following: Following
                 flags: Flags (on mobile)
+                deck: Deck
+                messages: Messages
+                messages-compose: Direct compose
+                messages-dialog: Dialog
                 formulaire-form: Form
                 formulaire-profile: Profile fields
                 formulaire-submission: Submission
@@ -85,3 +91,5 @@ kilowhat-custom-paths:
             reset: Reset path
             disabled: Extension not enabled
             redirect: Redirect default Flarum paths to new paths
+
+            global-reset-path: 'Path: {name}'
